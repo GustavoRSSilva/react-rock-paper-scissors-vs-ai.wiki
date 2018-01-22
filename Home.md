@@ -18,7 +18,10 @@ npm install
 npm run start
 ```
 
-
+# Requirements
+* The player one chooses one of the three available moves (rock, paper, scissors);
+* After the player one move, the AI picks one of the three available moves at random;
+* Once both moves are picked, the App resolves the game and shows the result;
 
 
 
